@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "store_name": "PrismDock Official Store",
+  "updated_at": "2026-12-16T13:58:00Z",
+  "plugins": [
+    {
+      "id": "app-hark",
+      "name": "Hark",
+      "version": "1.1.0",
+      "min_prismdock_version": "1.1.0",
+      "target_app": "hark",
+      "kind": "app",
+      "badge": "HARK",
+      "color": "#38bdf8",
+      "verified": true,
+      "summary": "Hark 应用适配插件：固定入口 hark.com，自动过滤 hark.com Cookie，被动采集 /api/billing/summary 日限额与月度总额度，并接入总览卡片、排序、详情页与顶栏状态胶囊。",
+      "permissions": [
+        "profiles:read",
+        "metrics:write"
+      ],
+      "archive": "app-hark-1.1.0.zip",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-hark-1.1.0.zip",
+      "size_bytes": 3867,
+      "sha256": "fbaf0e9c8e0c05eeff932a21c4a57ad4092e2ee3a2687754f174269707bbb34a"
+    },
+    {
+      "id": "app-muse",
+      "name": "Meta Muse",
+      "version": "1.1.0",
+      "min_prismdock_version": "1.1.0",
+      "target_app": "muse",
+      "kind": "app",
+      "badge": "MUSE",
+      "color": "#a78bfa",
+      "verified": true,
+      "summary": "Meta Muse 应用适配插件：固定入口 muse.ai，自动识别并过滤 muse.ai / meta.com Cookie，被动采集周限额与永久额外额度，并接入总览卡片、排序、详情页与顶栏状态胶囊。",
+      "permissions": [
+        "profiles:read",
+        "metrics:write"
+      ],
+      "archive": "app-muse-1.1.0.zip",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-muse-1.1.0.zip",
+      "size_bytes": 5069,
+      "sha256": "a09f0dd9b3d32a580e8aa956177ab875794ea7197d5052944cf8413d6b763726"
+    }
+  ]
+}
