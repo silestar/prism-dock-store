@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "store_name": "PrismDock Official Store",
-  "updated_at": "2026-12-16T16:46:27Z",
+  "updated_at": "2026-12-16T17:20:00Z",
   "plugins": [
     {
       "id": "app-hark",
@@ -46,23 +46,23 @@
     {
       "id": "proxy-pool",
       "name": "代理配置与出口巡检",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "min_prismdock_version": "1.1.0",
       "target_app": "global",
       "kind": "extension",
       "badge": "PROXY",
       "color": "#0ea5e9",
       "verified": true,
-      "summary": "多出口代理池管理、本机端口扫描、智能批量导入/导出迁移、并发出口 IP 测活与同 IP 撞车预警；安装后自动增强身份配置下拉选择与系统下载网络通道。",
+      "summary": "多出口代理池管理、本机端口扫描、智能批量导入/导出迁移、并发出口 IP 测活与同 IP 撞车预警（显示节点名称与端口并高亮标注）；安装后自动增强身份配置下拉选择与系统下载网络通道。",
       "permissions": [
         "network",
         "relays:read",
         "relays:write"
       ],
-      "archive": "proxy-pool-1.0.0.zip",
-      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/proxy-pool-1.0.0.zip",
-      "size_bytes": 11189,
-      "sha256": "2dcea47e15e6a3cc416679fcbfd5ccea9088f46ad489b26d3a4a0109ef50fd9f"
+      "archive": "proxy-pool-1.0.1.zip",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/proxy-pool-1.0.1.zip",
+      "size_bytes": 11529,
+      "sha256": "c81aad910cfef8e4b0f652213326160eb36b4d68c23fad9f073c7549225f4c59"
     },
     {
       "id": "skill-studio",
