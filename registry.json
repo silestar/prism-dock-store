@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "store_name": "PrismDock Official Store",
-  "updated_at": "2026-12-16T13:58:00Z",
+  "updated_at": "2026-12-16T16:46:27Z",
   "plugins": [
     {
       "id": "app-hark",
@@ -42,6 +42,47 @@
       "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-muse-1.1.0.zip",
       "size_bytes": 5069,
       "sha256": "a09f0dd9b3d32a580e8aa956177ab875794ea7197d5052944cf8413d6b763726"
+    },
+    {
+      "id": "proxy-pool",
+      "name": "代理配置与出口巡检",
+      "version": "1.0.0",
+      "min_prismdock_version": "1.1.0",
+      "target_app": "global",
+      "kind": "extension",
+      "badge": "PROXY",
+      "color": "#0ea5e9",
+      "verified": true,
+      "summary": "多出口代理池管理、本机端口扫描、智能批量导入/导出迁移、并发出口 IP 测活与同 IP 撞车预警；安装后自动增强身份配置下拉选择与系统下载网络通道。",
+      "permissions": [
+        "network",
+        "relays:read",
+        "relays:write"
+      ],
+      "archive": "proxy-pool-1.0.0.zip",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/proxy-pool-1.0.0.zip",
+      "size_bytes": 11189,
+      "sha256": "2dcea47e15e6a3cc416679fcbfd5ccea9088f46ad489b26d3a4a0109ef50fd9f"
+    },
+    {
+      "id": "skill-studio",
+      "name": "SKILL.md 技能库",
+      "version": "1.0.0",
+      "min_prismdock_version": "1.1.0",
+      "target_app": "global",
+      "kind": "extension",
+      "badge": "SKILL",
+      "color": "#a855f7",
+      "verified": true,
+      "summary": "App-Scoped SKILL.md 提示词与工作流技能库：按通用或指定应用作用域管理可复用 Markdown 模板，并在身份详情页与右侧抽屉提供一键复制胶囊。",
+      "permissions": [
+        "profiles:read",
+        "filesystem:skills_dir"
+      ],
+      "archive": "skill-studio-1.0.0.zip",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/skill-studio-1.0.0.zip",
+      "size_bytes": 11914,
+      "sha256": "057e1e9e7ef144d6b207406a0e7023d824475e3b9d3b1a279cb559ebd8b86df4"
     }
   ]
 }
