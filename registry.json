@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "store_name": "PrismDock Official Store",
-  "updated_at": "2026-12-16T17:20:00Z",
+  "updated_at": "2026-12-16T17:25:00Z",
   "plugins": [
     {
       "id": "app-hark",
@@ -83,6 +83,26 @@
       "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/skill-studio-1.0.0.zip",
       "size_bytes": 11914,
       "sha256": "057e1e9e7ef144d6b207406a0e7023d824475e3b9d3b1a279cb559ebd8b86df4"
+    },
+    {
+      "id": "tag-board",
+      "name": "标签与分组管理",
+      "version": "1.0.0",
+      "min_prismdock_version": "1.1.0",
+      "target_app": "global",
+      "kind": "extension",
+      "badge": "TAGS",
+      "color": "#10b981",
+      "verified": true,
+      "summary": "标签与分组看板抽屉插件（Box 模式）：按分组标签实时汇总身份总数与运行状态，支持一键联动筛选总览大屏、批量打标/移出、标签重命名与清理。",
+      "permissions": [
+        "profiles:read",
+        "profiles:write_tags"
+      ],
+      "archive": "tag-board-1.0.0.zip",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/tag-board-1.0.0.zip",
+      "size_bytes": 6623,
+      "sha256": "6452b26a29d9d944c5f8d9e604e4351d485bc8eda4f1feac732eb52f6ee71821"
     }
   ]
 }
