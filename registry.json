@@ -1,50 +1,50 @@
 {
   "schema_version": 1,
   "store_name": "PrismDock Official Store",
-  "updated_at": "2026-12-17T02:45:00Z",
+  "updated_at": "2026-12-17T04:34:00Z",
   "plugins": [
     {
       "id": "app-hark",
       "name": "Hark",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "min_prismdock_version": "1.1.0",
       "target_app": "hark",
       "kind": "app",
       "badge": "HARK",
       "color": "#38bdf8",
       "verified": true,
-      "summary": "Hark 应用适配插件：支持离线单号/批量刷新额度、登录过期红标与邮箱自动补全、系统浏览器 PKCE OAuth 一键登录（Google/Apple）、⚡ 智能切号（自动切最高余量健康号）及动态重置倒计时。",
+      "summary": "Hark 应用适配插件：支持离线单号/批量刷新额度、总览分类页批量刷新、登录过期红标与邮箱自动补全、系统浏览器 PKCE OAuth 一键登录（Google/Apple）、⚡ 智能切号及动态重置倒计时。",
       "permissions": [
         "profiles:read",
         "profiles:write",
         "metrics:write",
         "network"
       ],
-      "archive": "app-hark-1.2.0.zip",
-      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-hark-1.2.0.zip",
-      "size_bytes": 22911,
-      "sha256": "8c149359f0e86e368057f0fb2d0df5433789869c36859ae0b8a78ca2ed5e7cb7"
+      "archive": "app-hark-1.2.1.zip",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-hark-1.2.1.zip",
+      "size_bytes": 23696,
+      "sha256": "b44e81eb8ccb76865a631e55accf5e1590e6bbaa34dc34e59f1952a051ee095c"
     },
     {
       "id": "app-muse",
       "name": "Meta Muse",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "min_prismdock_version": "1.1.0",
       "target_app": "muse",
       "kind": "app",
       "badge": "MUSE",
       "color": "#a78bfa",
       "verified": true,
-      "summary": "Meta Muse 应用适配插件：支持离线单号/批量刷新周限额与永久额外额度（自动发现 Next-Action ID）、登录过期红标、HTTP 429 限流提示、⚡ 智能切号、动态重置倒计时及双域 Cookie（muse.ai + meta.com）引导。",
+      "summary": "Meta Muse 应用适配插件：支持离线单号/批量刷新周限额与永久额外额度（自动发现 Next-Action ID）、总览分类页批量刷新、登录过期红标、HTTP 429 限流提示、⚡ 智能切号、动态重置倒计时及双域 Cookie 引导。",
       "permissions": [
         "profiles:read",
         "metrics:write",
         "network"
       ],
-      "archive": "app-muse-1.2.0.zip",
-      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-muse-1.2.0.zip",
-      "size_bytes": 18772,
-      "sha256": "03e6ea35828a40b7deafa4f5d5974f009ea32e6cd2cbd0d19eac15b06ec35afa"
+      "archive": "app-muse-1.2.1.zip",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-muse-1.2.1.zip",
+      "size_bytes": 19513,
+      "sha256": "365f47706b24e9705c1d87bf8202d307decbff2ba2210fa22a5fbfd050f88a29"
     },
     {
       "id": "proxy-pool",
