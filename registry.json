@@ -1,8 +1,96 @@
 {
   "schema_version": 1,
   "store_name": "PrismDock Official Store",
-  "updated_at": "2026-12-17T04:34:00Z",
+  "updated_at": "2026-12-17T08:15:27.637056Z",
   "plugins": [
+    {
+      "id": "app-chatgpt",
+      "name": "ChatGPT",
+      "version": "1.0.0",
+      "min_prismdock_version": "1.1.0",
+      "target_app": "chatgpt",
+      "kind": "app",
+      "category": "platform",
+      "badge": "GPT",
+      "color": "#10a37f",
+      "verified": true,
+      "summary": "ChatGPT 应用适配插件：提供独立隔离入口 chatgpt.com、自动识别过滤 chatgpt.com / openai.com Cookie、多号快捷切换抽屉与官方常用工作区直达导航。",
+      "changelog": "首发 v1.0.0：ChatGPT 独立沙箱适配、双域 Cookie 自动过滤、同平台多号一键秒切与官方常用页面快捷导航。",
+      "permissions": [
+        "profiles:read"
+      ],
+      "archive": "app-chatgpt-1.0.0.zip",
+      "size_bytes": 4459,
+      "sha256": "7151f1387a5ed4f7911f9ba40049b8ff7b19219663e165865610269b783d8e43",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-chatgpt-1.0.0.zip",
+      "signature_ed25519": "sh3I/zMII9fbNxzOMIAm3kU2pV/aLIYgehrAnokk7lHw7R2OfvZp7JKerO6LHW/B/Aa+NeM6Tf08A5GHuZ43CA=="
+    },
+    {
+      "id": "app-claude",
+      "name": "Claude",
+      "version": "1.0.0",
+      "min_prismdock_version": "1.1.0",
+      "target_app": "claude",
+      "kind": "app",
+      "category": "platform",
+      "badge": "CLAUDE",
+      "color": "#d97706",
+      "verified": true,
+      "summary": "Claude 应用适配插件：提供独立隔离入口 claude.ai、自动识别过滤 claude.ai Cookie、多号一键秒切抽屉与 Projects / Usage 官方页面直达导航。",
+      "changelog": "首发 v1.0.0：Claude 独立沙箱适配、claude.ai Cookie 自动过滤、同平台多号一键秒切与 Projects/Usage 快捷导航。",
+      "permissions": [
+        "profiles:read"
+      ],
+      "archive": "app-claude-1.0.0.zip",
+      "size_bytes": 4408,
+      "sha256": "13517dd075b4c711d87668bec4961aef825845ba42f5b8248a036f2a57c0d694",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-claude-1.0.0.zip",
+      "signature_ed25519": "D87UO4qJH1o7dzpzimc8XrMaSS0v6ansezF8U7cJZpQVzVOwh0LP2hunHrEk51ijKnCUBUQFOhwtT3bWc8TdCA=="
+    },
+    {
+      "id": "app-deepseek",
+      "name": "DeepSeek",
+      "version": "1.0.0",
+      "min_prismdock_version": "1.1.0",
+      "target_app": "deepseek",
+      "kind": "app",
+      "category": "platform",
+      "badge": "DEEPSEEK",
+      "color": "#4f46e5",
+      "verified": true,
+      "summary": "DeepSeek 应用适配插件：提供独立隔离入口 chat.deepseek.com、自动识别过滤 deepseek.com Cookie、多号一键秒切抽屉与 API 开放平台快捷导航。",
+      "changelog": "首发 v1.0.0：DeepSeek 独立沙箱适配、deepseek.com Cookie 自动过滤、同平台多号一键秒切与开放平台直达导航。",
+      "permissions": [
+        "profiles:read"
+      ],
+      "archive": "app-deepseek-1.0.0.zip",
+      "size_bytes": 4441,
+      "sha256": "4bb639e284cea1f4817c49fe6be186956f3694a4198c88e153d7ea5dcfd2558e",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-deepseek-1.0.0.zip",
+      "signature_ed25519": "wjBdudnm+3+fvU4fvH2mR/1/A3zquBHJt41r50AkQQq3pIB6FCfcqIA5Er+BqAavcNybG7otwt16NVWzCPHJAw=="
+    },
+    {
+      "id": "app-gemini",
+      "name": "Gemini",
+      "version": "1.0.0",
+      "min_prismdock_version": "1.1.0",
+      "target_app": "gemini",
+      "kind": "app",
+      "category": "platform",
+      "badge": "GEMINI",
+      "color": "#4285f4",
+      "verified": true,
+      "summary": "Google Gemini 应用适配插件：提供独立隔离入口 gemini.google.com、自动识别过滤 gemini.google.com / google.com Cookie、多号一键秒切抽屉与 Gems / AI Studio 快捷导航。",
+      "changelog": "首发 v1.0.0：Gemini 独立沙箱适配、Google 域 Cookie 自动过滤、同平台多号一键秒切与 Gems/AI Studio 快捷导航。",
+      "permissions": [
+        "profiles:read"
+      ],
+      "archive": "app-gemini-1.0.0.zip",
+      "size_bytes": 4410,
+      "sha256": "6a801d33ecd3955421a7f1310f9fc650f7c0d33b90a3a8956b665e23d2a66a6f",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-gemini-1.0.0.zip",
+      "signature_ed25519": "lGs03djgHW1udtKIZro2UkLVGFMXEnyGLoN3Zj1j/cN6LZQBLjZPF+Ioc5irgtOi1WhNLR4JECtsLXPyapRxAA=="
+    },
     {
       "id": "app-hark",
       "name": "Hark",
@@ -10,10 +98,12 @@
       "min_prismdock_version": "1.1.0",
       "target_app": "hark",
       "kind": "app",
+      "category": "platform",
       "badge": "HARK",
       "color": "#38bdf8",
       "verified": true,
-      "summary": "Hark 应用适配插件：支持离线单号/批量刷新额度、总览分类页批量刷新、登录过期红标与邮箱自动补全、系统浏览器 PKCE OAuth 一键登录（Google/Apple）、⚡ 智能切号及动态重置倒计时。",
+      "summary": "Hark 应用适配插件：支持离线单号/批量刷新额度、登录过期红标与邮箱自动补全、系统浏览器 PKCE OAuth 一键登录（Google/Apple）、⚡ 智能切号（自动切最高余量健康号）及动态重置倒计时。",
+      "changelog": "v1.2.1：新增总览分类页批量刷新、DPAPI 待注入 Cookie 优先覆盖、官方 Ed25519 数字签名认证。",
       "permissions": [
         "profiles:read",
         "profiles:write",
@@ -21,9 +111,10 @@
         "network"
       ],
       "archive": "app-hark-1.2.1.zip",
+      "size_bytes": 23816,
+      "sha256": "fead086ffd3fc2227ce441534eed2e47e30f3d147d4d341e2f32b40bbdaaa182",
       "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-hark-1.2.1.zip",
-      "size_bytes": 23696,
-      "sha256": "b44e81eb8ccb76865a631e55accf5e1590e6bbaa34dc34e59f1952a051ee095c"
+      "signature_ed25519": "S8kxB9HtLZoUv+mUYvhUIb9mmWeLZSKfvdBfzO9KslcOSKOOBaf/ZBLB5QhBoHeiC49cT/1pMIgkwPqs9uq6DQ=="
     },
     {
       "id": "app-muse",
@@ -32,19 +123,22 @@
       "min_prismdock_version": "1.1.0",
       "target_app": "muse",
       "kind": "app",
+      "category": "platform",
       "badge": "MUSE",
       "color": "#a78bfa",
       "verified": true,
-      "summary": "Meta Muse 应用适配插件：支持离线单号/批量刷新周限额与永久额外额度（自动发现 Next-Action ID）、总览分类页批量刷新、登录过期红标、HTTP 429 限流提示、⚡ 智能切号、动态重置倒计时及双域 Cookie 引导。",
+      "summary": "Meta Muse 应用适配插件：支持离线单号/批量刷新周限额与永久额外额度（自动发现 Next-Action ID）、登录过期红标、HTTP 429 限流提示、⚡ 智能切号、动态重置倒计时及双域 Cookie（muse.ai + meta.com）引导。",
+      "changelog": "v1.2.1：新增总览分类页批量刷新、Next-Action 自动发现与双域 Cookie 检测、官方 Ed25519 数字签名认证。",
       "permissions": [
         "profiles:read",
         "metrics:write",
         "network"
       ],
       "archive": "app-muse-1.2.1.zip",
+      "size_bytes": 19616,
+      "sha256": "fe1781e58b8baff8f08673d1f84776aa0ea2a9daca9554ce1b0686fde0d39618",
       "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-muse-1.2.1.zip",
-      "size_bytes": 19513,
-      "sha256": "365f47706b24e9705c1d87bf8202d307decbff2ba2210fa22a5fbfd050f88a29"
+      "signature_ed25519": "KQGan3jRqgjsnCHaA8E17igCpGmGuhQdDpfqyU/4ertSv1hN8vpAOaBJnfzdJ3hdAUJXtYEnMuhlyBjtaxpfAA=="
     },
     {
       "id": "proxy-pool",
@@ -53,19 +147,47 @@
       "min_prismdock_version": "1.1.0",
       "target_app": "global",
       "kind": "extension",
+      "category": "network",
       "badge": "PROXY",
       "color": "#0ea5e9",
       "verified": true,
-      "summary": "多出口代理池管理、本机端口扫描、智能批量导入/导出迁移、并发出口 IP 测活与同 IP 撞车预警（显示节点名称与端口并高亮标注）；安装后自动增强身份配置下拉选择与系统下载网络通道。",
+      "summary": "多出口代理池管理、本机端口扫描、智能批量导入/导出迁移、并发出口 IP 测活与同 IP 撞车预警；安装后自动增强身份配置下拉选择与系统下载网络通道。",
+      "changelog": "v1.0.1：撞车预警展示真实节点名与端口、支持批量导出迁移与官方 Ed25519 签名认证。",
       "permissions": [
         "network",
         "relays:read",
         "relays:write"
       ],
       "archive": "proxy-pool-1.0.1.zip",
+      "size_bytes": 11616,
+      "sha256": "8dd4dd0e28c1c6f058c00343372fa099ae0e9224300e58b692a8562e95cb1d87",
       "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/proxy-pool-1.0.1.zip",
-      "size_bytes": 11529,
-      "sha256": "c81aad910cfef8e4b0f652213326160eb36b4d68c23fad9f073c7549225f4c59"
+      "signature_ed25519": "NxKR/8TjE7r3J9LdjQNWZ2pqkNwyPZZSCSR7m7zSwdJeCzBp2XSF2iSL0agjjL3e5aETSL1cwnXhUYgZQhsnDg=="
+    },
+    {
+      "id": "quota-monitor",
+      "name": "多号额度监控与告警",
+      "version": "1.0.0",
+      "min_prismdock_version": "1.2.0",
+      "target_app": "global",
+      "kind": "extension",
+      "category": "monitoring",
+      "badge": "ALERT",
+      "color": "#f59e0b",
+      "verified": true,
+      "summary": "全平台多账号额度健康大盘与实时异常告警：跨应用聚合剩余额度与登录过期状态，低余量或过期时自动推送飞书 / 企业微信 / 钉钉 / Telegram / 通用 Webhook 通知（DPAPI 加密凭据与冷却防抖）。",
+      "changelog": "首发 v1.0.0：全平台多号额度健康大盘、总览抽屉健康概览、低余量/过期自动检测，以及 5 种 Webhook 渠道推送与防抖历史记录。",
+      "permissions": [
+        "profiles:read",
+        "quota:subscribe",
+        "network",
+        "secrets:scoped"
+      ],
+      "archive": "quota-monitor-1.0.0.zip",
+      "size_bytes": 17281,
+      "sha256": "d99d38f88842d4a9f8b98cc94d4f7c243a39b860ac4fb7b23acac73d58faf86b",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/quota-monitor-1.0.0.zip",
+      "signature_ed25519": "eVhxPhDu3F3bHINHh3u++OKKZeOAAVY3vPkuX8B5zNZi9gtNRRWIZxgloL9tVefYa4SpWyFg4C75DNEbEnp3Dg=="
     },
     {
       "id": "skill-studio",
@@ -74,18 +196,21 @@
       "min_prismdock_version": "1.1.0",
       "target_app": "global",
       "kind": "extension",
+      "category": "tools",
       "badge": "SKILL",
       "color": "#a855f7",
       "verified": true,
       "summary": "App-Scoped SKILL.md 提示词与工作流技能库：按通用或指定应用作用域管理可复用 Markdown 模板，并在身份详情页与右侧抽屉提供一键复制胶囊。",
+      "changelog": "v1.0.0：App-Scoped 提示词技能库与一键复制胶囊，已通过官方 Ed25519 签名认证。",
       "permissions": [
         "profiles:read",
         "filesystem:skills_dir"
       ],
       "archive": "skill-studio-1.0.0.zip",
+      "size_bytes": 11984,
+      "sha256": "67fe60fcb98b7f755b9915b463cc866b8560524573b5a13159ae00d3ec304461",
       "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/skill-studio-1.0.0.zip",
-      "size_bytes": 11914,
-      "sha256": "057e1e9e7ef144d6b207406a0e7023d824475e3b9d3b1a279cb559ebd8b86df4"
+      "signature_ed25519": "UCxpy73lGyKInpZ4W/xKMtQYO8za3RdUqs0o9v2eGqBn1A2uSgzez/baG/cNb2qplxwuYkEbK78cj8HwShtlCQ=="
     },
     {
       "id": "tag-board",
@@ -94,18 +219,21 @@
       "min_prismdock_version": "1.1.0",
       "target_app": "global",
       "kind": "extension",
+      "category": "tools",
       "badge": "TAGS",
       "color": "#10b981",
       "verified": true,
       "summary": "标签与分组看板抽屉插件（Box 模式）：按分组标签实时汇总身份总数与运行状态，支持一键联动筛选总览大屏、批量打标/移出、标签重命名与清理。",
+      "changelog": "v1.0.0：支持总览联动筛选与批量打标，已通过官方 Ed25519 签名认证。",
       "permissions": [
         "profiles:read",
         "profiles:write_tags"
       ],
       "archive": "tag-board-1.0.0.zip",
+      "size_bytes": 6693,
+      "sha256": "8db4d986712b2827a611866f4e5aac98b1c8d90a250d7aab22a143d81e163b33",
       "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/tag-board-1.0.0.zip",
-      "size_bytes": 6623,
-      "sha256": "6452b26a29d9d944c5f8d9e604e4351d485bc8eda4f1feac732eb52f6ee71821"
+      "signature_ed25519": "bWVGOam8XUTs9vugJMWUQngiXMhTKTODMpY8wshKRJnN4TgLTh9nDREOpmCc8JbNG0q+AE9o+O6Je5tQ22YACA=="
     }
   ]
 }
