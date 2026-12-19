@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "store_name": "PrismDock Official Store",
-  "updated_at": "2026-12-19T11:57:37.864031Z",
+  "updated_at": "2026-12-19T14:20:14.920344Z",
   "plugins": [
     {
       "id": "app-chatgpt",
       "name": "ChatGPT",
-      "version": "1.0.0",
-      "min_prismdock_version": "1.1.0",
+      "version": "1.1.0",
+      "min_prismdock_version": "1.4.0",
       "target_app": "chatgpt",
       "kind": "app",
       "category": "platform",
@@ -15,21 +15,21 @@
       "color": "#10a37f",
       "verified": true,
       "summary": "ChatGPT 应用适配插件：提供独立隔离入口 chatgpt.com、自动识别过滤 chatgpt.com / openai.com Cookie、多号快捷切换抽屉与官方常用工作区直达导航。",
-      "changelog": "首发 v1.0.0：ChatGPT 独立沙箱适配、双域 Cookie 自动过滤、同平台多号一键秒切与官方常用页面快捷导航。",
+      "changelog": "v1.1.0：适配 PrismDock v1.4.0 双作用域抽屉（仅 profile 工作台单身份 Box，不占独立 Tab、不在总览页占位）；新增批量 get_profile_widgets；UI 对齐 v1.4.0 规范（12px 最小字号、1.8px 线性 SVG 图标、双主题语义色板与 6px 圆角），移除界面与动作文案中的 Emoji。",
       "permissions": [
         "profiles:read"
       ],
-      "archive": "app-chatgpt-1.0.0.zip",
-      "size_bytes": 4459,
-      "sha256": "7151f1387a5ed4f7911f9ba40049b8ff7b19219663e165865610269b783d8e43",
-      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-chatgpt-1.0.0.zip",
-      "signature_ed25519": "sh3I/zMII9fbNxzOMIAm3kU2pV/aLIYgehrAnokk7lHw7R2OfvZp7JKerO6LHW/B/Aa+NeM6Tf08A5GHuZ43CA=="
+      "archive": "app-chatgpt-1.1.0.zip",
+      "size_bytes": 6183,
+      "sha256": "840e8ff8ac5cc6f6e18ee4d4bb9db26ada6b6a5bd841dd6b70fc2e2774508a18",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-chatgpt-1.1.0.zip",
+      "signature_ed25519": "LOT/HcC7ESJciqCrzxLQfN/pgi2cca8knAa/uP4sIrnxKKPyjPB7NvwIkMKcjoGW8lFW7fx1egD3/lhqvMrtBw=="
     },
     {
       "id": "app-claude",
       "name": "Claude",
-      "version": "1.0.0",
-      "min_prismdock_version": "1.1.0",
+      "version": "1.1.0",
+      "min_prismdock_version": "1.4.0",
       "target_app": "claude",
       "kind": "app",
       "category": "platform",
@@ -37,21 +37,21 @@
       "color": "#d97706",
       "verified": true,
       "summary": "Claude 应用适配插件：提供独立隔离入口 claude.ai、自动识别过滤 claude.ai Cookie、多号一键秒切抽屉与 Projects / Usage 官方页面直达导航。",
-      "changelog": "首发 v1.0.0：Claude 独立沙箱适配、claude.ai Cookie 自动过滤、同平台多号一键秒切与 Projects/Usage 快捷导航。",
+      "changelog": "v1.1.0：适配 PrismDock v1.4.0 双作用域抽屉（仅 profile 工作台单身份 Box，不占独立 Tab、不在总览页占位）；新增批量 get_profile_widgets；UI 对齐 v1.4.0 规范（12px 最小字号、1.8px 线性 SVG 图标、双主题语义色板与 6px 圆角），移除界面与动作文案中的 Emoji。",
       "permissions": [
         "profiles:read"
       ],
-      "archive": "app-claude-1.0.0.zip",
-      "size_bytes": 4408,
-      "sha256": "13517dd075b4c711d87668bec4961aef825845ba42f5b8248a036f2a57c0d694",
-      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-claude-1.0.0.zip",
-      "signature_ed25519": "D87UO4qJH1o7dzpzimc8XrMaSS0v6ansezF8U7cJZpQVzVOwh0LP2hunHrEk51ijKnCUBUQFOhwtT3bWc8TdCA=="
+      "archive": "app-claude-1.1.0.zip",
+      "size_bytes": 6147,
+      "sha256": "dc7a6e6cd0d1339999f8aeb904c44e0c2e72a91ec954e5e2cfaf2d251a7721c7",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-claude-1.1.0.zip",
+      "signature_ed25519": "xzAWz0es+oLAHlX0WVfYdh6r9fdtIgXYZFMfUnCMsVQE1l4qzlZkLawuuyIVH42h0V4HKoeADDOqWr4OKFuwDw=="
     },
     {
       "id": "app-deepseek",
       "name": "DeepSeek",
-      "version": "1.0.0",
-      "min_prismdock_version": "1.1.0",
+      "version": "1.1.0",
+      "min_prismdock_version": "1.4.0",
       "target_app": "deepseek",
       "kind": "app",
       "category": "platform",
@@ -59,21 +59,21 @@
       "color": "#4f46e5",
       "verified": true,
       "summary": "DeepSeek 应用适配插件：提供独立隔离入口 chat.deepseek.com、自动识别过滤 deepseek.com Cookie、多号一键秒切抽屉与 API 开放平台快捷导航。",
-      "changelog": "首发 v1.0.0：DeepSeek 独立沙箱适配、deepseek.com Cookie 自动过滤、同平台多号一键秒切与开放平台直达导航。",
+      "changelog": "v1.1.0：适配 PrismDock v1.4.0 双作用域抽屉（仅 profile 工作台单身份 Box，不占独立 Tab、不在总览页占位）；新增批量 get_profile_widgets；UI 对齐 v1.4.0 规范（12px 最小字号、1.8px 线性 SVG 图标、双主题语义色板与 6px 圆角），移除界面与动作文案中的 Emoji。",
       "permissions": [
         "profiles:read"
       ],
-      "archive": "app-deepseek-1.0.0.zip",
-      "size_bytes": 4441,
-      "sha256": "4bb639e284cea1f4817c49fe6be186956f3694a4198c88e153d7ea5dcfd2558e",
-      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-deepseek-1.0.0.zip",
-      "signature_ed25519": "wjBdudnm+3+fvU4fvH2mR/1/A3zquBHJt41r50AkQQq3pIB6FCfcqIA5Er+BqAavcNybG7otwt16NVWzCPHJAw=="
+      "archive": "app-deepseek-1.1.0.zip",
+      "size_bytes": 6186,
+      "sha256": "87b8149d0168c9127357f55773c5968271818f092bcc72bbb6463000edefe225",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-deepseek-1.1.0.zip",
+      "signature_ed25519": "fh1eMkizqmomPmNj4rqfIxmGb7wEPrtzdZduqvr7MdBCmb21B2Xphn4vRcjUyEJY2Z1vIUdletKg+jGNW5y8AQ=="
     },
     {
       "id": "app-gemini",
       "name": "Gemini",
-      "version": "1.0.0",
-      "min_prismdock_version": "1.1.0",
+      "version": "1.1.0",
+      "min_prismdock_version": "1.4.0",
       "target_app": "gemini",
       "kind": "app",
       "category": "platform",
@@ -81,15 +81,15 @@
       "color": "#4285f4",
       "verified": true,
       "summary": "Google Gemini 应用适配插件：提供独立隔离入口 gemini.google.com、自动识别过滤 gemini.google.com / google.com Cookie、多号一键秒切抽屉与 Gems / AI Studio 快捷导航。",
-      "changelog": "首发 v1.0.0：Gemini 独立沙箱适配、Google 域 Cookie 自动过滤、同平台多号一键秒切与 Gems/AI Studio 快捷导航。",
+      "changelog": "v1.1.0：适配 PrismDock v1.4.0 双作用域抽屉（仅 profile 工作台单身份 Box，不占独立 Tab、不在总览页占位）；新增批量 get_profile_widgets；UI 对齐 v1.4.0 规范（12px 最小字号、1.8px 线性 SVG 图标、双主题语义色板与 6px 圆角），移除界面与动作文案中的 Emoji。",
       "permissions": [
         "profiles:read"
       ],
-      "archive": "app-gemini-1.0.0.zip",
-      "size_bytes": 4410,
-      "sha256": "6a801d33ecd3955421a7f1310f9fc650f7c0d33b90a3a8956b665e23d2a66a6f",
-      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-gemini-1.0.0.zip",
-      "signature_ed25519": "lGs03djgHW1udtKIZro2UkLVGFMXEnyGLoN3Zj1j/cN6LZQBLjZPF+Ioc5irgtOi1WhNLR4JECtsLXPyapRxAA=="
+      "archive": "app-gemini-1.1.0.zip",
+      "size_bytes": 6169,
+      "sha256": "9c992a9388d85416b46f19203447d9fe82cad226cc86991947fcec2c92cca9c4",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-gemini-1.1.0.zip",
+      "signature_ed25519": "jQ4Bo3zZkZnIQghsy9rbpFmo4B88UOBCKCVxdL1oHMc8sCSCOqg+yT1TR2rIUHQtF80zslrm8YJ2qW5tuQ9cAg=="
     },
     {
       "id": "app-hark",
@@ -143,8 +143,8 @@
     {
       "id": "proxy-pool",
       "name": "代理配置与出口巡检",
-      "version": "1.0.1",
-      "min_prismdock_version": "1.1.0",
+      "version": "1.1.0",
+      "min_prismdock_version": "1.4.0",
       "target_app": "global",
       "kind": "extension",
       "category": "network",
@@ -152,23 +152,23 @@
       "color": "#0ea5e9",
       "verified": true,
       "summary": "多出口代理池管理、本机端口扫描、智能批量导入/导出迁移、并发出口 IP 测活与同 IP 撞车预警；安装后自动增强身份配置下拉选择与系统下载网络通道。",
-      "changelog": "v1.0.1：撞车预警展示真实节点名与端口、支持批量导出迁移与官方 Ed25519 签名认证。",
+      "changelog": "v1.1.0：适配 PrismDock v1.4.0 双作用域抽屉（工作台单身份态挂载 profile 紧凑 Box，汇总代理节点健康并直达工作台；总览态不占位）；工作台补齐 prismdock-context / prismdock-drawer-context 同步；UI 对齐 v1.4.0 规范（12px 最小字号、1.8px 线性 SVG 图标、双主题语义色板与 6/10px 圆角），清理全部界面与提示 Emoji。",
       "permissions": [
         "network",
         "relays:read",
         "relays:write"
       ],
-      "archive": "proxy-pool-1.0.1.zip",
-      "size_bytes": 11616,
-      "sha256": "8dd4dd0e28c1c6f058c00343372fa099ae0e9224300e58b692a8562e95cb1d87",
-      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/proxy-pool-1.0.1.zip",
-      "signature_ed25519": "NxKR/8TjE7r3J9LdjQNWZ2pqkNwyPZZSCSR7m7zSwdJeCzBp2XSF2iSL0agjjL3e5aETSL1cwnXhUYgZQhsnDg=="
+      "archive": "proxy-pool-1.1.0.zip",
+      "size_bytes": 13540,
+      "sha256": "82e61c3f45f0c7a959b3eee8530e2e546995b3130e701989f2ba398cd8b59252",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/proxy-pool-1.1.0.zip",
+      "signature_ed25519": "UOaLuCpKJ8dfro3XRkSgJBNokuCKTre6yG6FA45b5p1FBUhWRPffTBGKs67upF1uMUig79ET7hN3O9u9UXJOCw=="
     },
     {
       "id": "quota-monitor",
       "name": "多号额度监控与告警",
-      "version": "1.0.0",
-      "min_prismdock_version": "1.2.0",
+      "version": "1.1.0",
+      "min_prismdock_version": "1.4.0",
       "target_app": "global",
       "kind": "extension",
       "category": "monitoring",
@@ -176,24 +176,24 @@
       "color": "#f59e0b",
       "verified": true,
       "summary": "全平台多账号额度健康大盘与实时异常告警：跨应用聚合剩余额度与登录过期状态，低余量或过期时自动推送飞书 / 企业微信 / 钉钉 / Telegram / 通用 Webhook 通知（DPAPI 加密凭据与冷却防抖）。",
-      "changelog": "首发 v1.0.0：全平台多号额度健康大盘、总览抽屉健康概览、低余量/过期自动检测，以及 5 种 Webhook 渠道推送与防抖历史记录。",
+      "changelog": "v1.1.0：适配 PrismDock v1.4.0 双作用域抽屉（overview 为全平台健康聚合 Box，profile 为当前身份额度健康紧凑 Box）；工作台补齐 prismdock-context / prismdock-drawer-context 同步；UI 对齐 v1.4.0 规范（12px 最小字号、1.8px 线性 SVG 图标、双主题语义色板与 6/10px 圆角），告警标题与面板去 Emoji。",
       "permissions": [
         "profiles:read",
         "quota:subscribe",
         "network",
         "secrets:scoped"
       ],
-      "archive": "quota-monitor-1.0.0.zip",
-      "size_bytes": 17281,
-      "sha256": "d99d38f88842d4a9f8b98cc94d4f7c243a39b860ac4fb7b23acac73d58faf86b",
-      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/quota-monitor-1.0.0.zip",
-      "signature_ed25519": "eVhxPhDu3F3bHINHh3u++OKKZeOAAVY3vPkuX8B5zNZi9gtNRRWIZxgloL9tVefYa4SpWyFg4C75DNEbEnp3Dg=="
+      "archive": "quota-monitor-1.1.0.zip",
+      "size_bytes": 20606,
+      "sha256": "27ff39b309022476be0962d4ac003a439c6accae209056f4d957b730d20cd840",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/quota-monitor-1.1.0.zip",
+      "signature_ed25519": "gdQBO4/ba+IePKcuOhnok2BFeS3ITYbkrwhK1O5ZHuOH103DRtSyHX2jOKFSMP6Je32z79FsmPaRuXleuxKKCw=="
     },
     {
       "id": "skill-studio",
       "name": "SKILL.md 技能库",
-      "version": "1.0.0",
-      "min_prismdock_version": "1.1.0",
+      "version": "1.1.0",
+      "min_prismdock_version": "1.4.0",
       "target_app": "global",
       "kind": "extension",
       "category": "tools",
@@ -201,39 +201,39 @@
       "color": "#a855f7",
       "verified": true,
       "summary": "App-Scoped SKILL.md 提示词与工作流技能库：按通用或指定应用作用域管理可复用 Markdown 模板，并在身份详情页与右侧抽屉提供一键复制胶囊。",
-      "changelog": "v1.0.0：App-Scoped 提示词技能库与一键复制胶囊，已通过官方 Ed25519 签名认证。",
+      "changelog": "v1.1.0：适配 PrismDock v1.4.0 双作用域抽屉（工作台单身份态挂载 profile 紧凑 Box，一键复制匹配技能；总览态不占位）；工作台补齐 prismdock-context / prismdock-drawer-context 同步；UI 对齐 v1.4.0 规范（12px 最小字号、1.8px 线性 SVG 图标、双主题语义色板与 6/10px 圆角），移除界面与动作文案中的 Emoji。",
       "permissions": [
         "profiles:read",
         "filesystem:skills_dir"
       ],
-      "archive": "skill-studio-1.0.0.zip",
-      "size_bytes": 11984,
-      "sha256": "67fe60fcb98b7f755b9915b463cc866b8560524573b5a13159ae00d3ec304461",
-      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/skill-studio-1.0.0.zip",
-      "signature_ed25519": "UCxpy73lGyKInpZ4W/xKMtQYO8za3RdUqs0o9v2eGqBn1A2uSgzez/baG/cNb2qplxwuYkEbK78cj8HwShtlCQ=="
+      "archive": "skill-studio-1.1.0.zip",
+      "size_bytes": 13133,
+      "sha256": "0674760c4b864eaaf3ce1b69ce0293274fc7bdadf162b338bb3e400ccb66ff44",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/skill-studio-1.1.0.zip",
+      "signature_ed25519": "lsBej/lRyqYr1QacBQeLzwhuxfBhb603dVNuff6pPfxkUjZfx1F7YKZoqZbYwNFPLXjT4XH4vSfusz811YCyAw=="
     },
     {
       "id": "tag-board",
       "name": "标签与分组管理",
-      "version": "1.0.0",
-      "min_prismdock_version": "1.1.0",
+      "version": "1.1.0",
+      "min_prismdock_version": "1.4.0",
       "target_app": "global",
       "kind": "extension",
       "category": "tools",
       "badge": "TAGS",
       "color": "#10b981",
       "verified": true,
-      "summary": "标签与分组看板抽屉插件（Box 模式）：按分组标签实时汇总身份总数与运行状态，支持一键联动筛选总览大屏、批量打标/移出、标签重命名与清理。",
-      "changelog": "v1.0.0：支持总览联动筛选与批量打标，已通过官方 Ed25519 签名认证。",
+      "summary": "标签与分组看板抽屉插件（总览 Box 模式）：按分组标签实时汇总身份总数与运行状态，支持一键联动筛选总览大屏、批量打标/移出、标签重命名与清理。",
+      "changelog": "v1.1.0：适配 PrismDock v1.4.0 双作用域抽屉（仅总览态挂载 overview Box，工作台单身份态不再占用抽屉）；补齐 preserve_on_upgrade 升级保护；UI 对齐 v1.4.0 规范（12px 最小字号、1.8px 线性 SVG 图标、双主题语义色板与 6/10px 圆角），同步 prismdock-context / prismdock-drawer-context。",
       "permissions": [
         "profiles:read",
         "profiles:write_tags"
       ],
-      "archive": "tag-board-1.0.0.zip",
-      "size_bytes": 6693,
-      "sha256": "8db4d986712b2827a611866f4e5aac98b1c8d90a250d7aab22a143d81e163b33",
-      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/tag-board-1.0.0.zip",
-      "signature_ed25519": "bWVGOam8XUTs9vugJMWUQngiXMhTKTODMpY8wshKRJnN4TgLTh9nDREOpmCc8JbNG0q+AE9o+O6Je5tQ22YACA=="
+      "archive": "tag-board-1.1.0.zip",
+      "size_bytes": 8186,
+      "sha256": "e7260b2139dd01a8db9d4140ec96d8c1d15a5482f16b15074904212865281159",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/tag-board-1.1.0.zip",
+      "signature_ed25519": "+47QizMHgNohc2uWmBQaGo/PM2Ys576ofzHrwtaHVUwAUeAXhcR7btldh6sAwCEoqnkjBxguyK26mATq5iGQBA=="
     }
   ]
 }
