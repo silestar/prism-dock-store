@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "store_name": "PrismDock Official Store",
-  "updated_at": "2026-12-19T11:47:08.221489Z",
+  "updated_at": "2026-12-19T11:57:37.864031Z",
   "plugins": [
     {
       "id": "app-chatgpt",
@@ -94,7 +94,7 @@
     {
       "id": "app-hark",
       "name": "Hark",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "min_prismdock_version": "1.4.0",
       "target_app": "hark",
       "kind": "app",
@@ -103,18 +103,18 @@
       "color": "#38bdf8",
       "verified": true,
       "summary": "Hark 应用适配插件：支持离线单号/批量刷新额度、登录过期红标与邮箱自动补全、系统浏览器 PKCE OAuth 一键登录（Google/Apple）、智能切号（自动切最高余量健康号）及动态重置倒计时。",
-      "changelog": "v1.3.2：悬停额度卡详情收紧为「已用 77.2万/800万·余722.8万·8小时39分后重置」单行格式，在底座 264px 固定高度内不折行、不出现内部滚动条；抽屉头部改用规范线性 SVG 图标（抽屉页签图标受底座限制仅支持纯文本），Hark 官方 Logo 资源 ui/hark-logo.png 暂存保留，待底座支持自定义图片图标后启用。",
+      "changelog": "v1.3.3：总览态（overview）与工作台单身份态（profile）抽屉均改为 box 平铺盒，不再占用独立 Tab 页签；总览态仅保留批量刷新按钮（不展示具体身份额度），工作台态展示完整单号面板。v1.3.2：悬停额度卡详情收紧为「已用 77.2万/800万·余722.8万·8小时39分后重置」单行格式，在底座 264px 固定高度内不折行、不出现内部滚动条；抽屉头部改用规范线性 SVG 图标（抽屉页签图标受底座限制仅支持纯文本），Hark 官方 Logo 资源 ui/hark-logo.png 暂存保留，待底座支持自定义图片图标后启用。",
       "permissions": [
         "profiles:read",
         "profiles:write",
         "metrics:write",
         "network"
       ],
-      "archive": "app-hark-1.3.2.zip",
-      "size_bytes": 27586,
-      "sha256": "5958ca6dcaa5750a15e04be9079a21931843be15146c92ddc9e4e51cf298eb5e",
-      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-hark-1.3.2.zip",
-      "signature_ed25519": "Fbc+zlx0jkZUU9M8VOn3kxbhRv+PIJeDvyGxczJdeUam/BWfVW0TeLvQjMD/DB8vNaKpGOn1rL4ADLliwh49DQ=="
+      "archive": "app-hark-1.3.3.zip",
+      "size_bytes": 27668,
+      "sha256": "7c271e5cd3029bacb25efe4cf4a5064d38b0db5328d5e686e5d9141598bca10c",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-hark-1.3.3.zip",
+      "signature_ed25519": "r5jMyOQTLtyvI8uDQe7LrP2Wei48/IMIpm5u2sOi5i83nZ4DTwhrEEp2L2s4blEQtBJApr1DQSbL5tRax/fNAA=="
     },
     {
       "id": "app-muse",
