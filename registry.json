@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "store_name": "PrismDock Official Store",
-  "updated_at": "2026-12-21T08:56:21.186246Z",
+  "updated_at": "2026-12-21T12:32:06.378914Z",
   "plugins": [
     {
       "id": "app-chatgpt",
@@ -94,7 +94,7 @@
     {
       "id": "app-hark",
       "name": "Hark",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "min_prismdock_version": "1.4.0",
       "target_app": "hark",
       "kind": "app",
@@ -103,7 +103,7 @@
       "color": "#38bdf8",
       "verified": true,
       "summary": "Hark 应用适配插件：支持离线单号/批量刷新额度、登录过期红标与邮箱自动补全、系统浏览器 PKCE OAuth 一键登录（Google/Apple）、智能切号（自动切最高余量健康号）及动态重置倒计时。",
-      "changelog": "v1.4.0：适配 PrismDock v1.5 插件上下文收窄与权限机制——清单补充声明 cookies:read / relays:read 权限；状态文件改用 context.workspace_dir，额度快照改用 context.quotas.latest，待注入 Cookie 改用 context.cookies.read（旧版底座 1.4.x 自动回退旧接口，不触发旧接口/越权提示）；启用 ui/hark-logo.png 作为插件图片图标（插件中心、顶栏徽章、抽屉头部与 Rail 统一显示官方 Logo）。v1.3.4：修复内置浏览器打开/刷新后顶栏胶囊已显示最新剩余额度、但抽屉内额度停留在旧快照的问题——抽屉改为每 3 秒轻量轮询状态（仅数据变化时重绘，切回可见/聚焦时立即补查），并新增 light 状态读取避免高频轮询触发底座全量 profile 富化。v1.3.3：总览态（overview）与工作台单身份态（profile）抽屉均改为 box 平铺盒，不再占用独立 Tab 页签；总览态仅保留批量刷新按钮（不展示具体身份额度），工作台态展示完整单号面板。v1.3.2：悬停额度卡详情收紧为「已用 77.2万/800万·余722.8万·8小时39分后重置」单行格式，在底座 264px 固定高度内不折行、不出现内部滚动条；抽屉头部改用规范线性 SVG 图标（抽屉页签图标受底座限制仅支持纯文本），Hark 官方 Logo 资源 ui/hark-logo.png 暂存保留，待底座支持自定义图片图标后启用。",
+      "changelog": "v1.4.1：展示时按快照内的重置时间自动回滚——日限额/月限额重置时间已过时，本地按重置后满额展示（已用 0%、剩余 100%，标注「已重置（本地估算，待同步）」），无需访问 Hark 网站；真实数值仍以打开内置浏览器被动采集或手动刷新为准。v1.4.0：适配 PrismDock v1.5 插件上下文收窄与权限机制——清单补充声明 cookies:read / relays:read 权限；状态文件改用 context.workspace_dir，额度快照改用 context.quotas.latest，待注入 Cookie 改用 context.cookies.read（旧版底座 1.4.x 自动回退旧接口，不触发旧接口/越权提示）；启用 ui/hark-logo.png 作为插件图片图标（插件中心、顶栏徽章、抽屉头部与 Rail 统一显示官方 Logo）。v1.3.4：修复内置浏览器打开/刷新后顶栏胶囊已显示最新剩余额度、但抽屉内额度停留在旧快照的问题——抽屉改为每 3 秒轻量轮询状态（仅数据变化时重绘，切回可见/聚焦时立即补查），并新增 light 状态读取避免高频轮询触发底座全量 profile 富化。v1.3.3：总览态（overview）与工作台单身份态（profile）抽屉均改为 box 平铺盒，不再占用独立 Tab 页签；总览态仅保留批量刷新按钮（不展示具体身份额度），工作台态展示完整单号面板。v1.3.2：悬停额度卡详情收紧为「已用 77.2万/800万·余722.8万·8小时39分后重置」单行格式，在底座 264px 固定高度内不折行、不出现内部滚动条；抽屉头部改用规范线性 SVG 图标（抽屉页签图标受底座限制仅支持纯文本），Hark 官方 Logo 资源 ui/hark-logo.png 暂存保留，待底座支持自定义图片图标后启用。",
       "permissions": [
         "profiles:read",
         "profiles:write",
@@ -112,16 +112,16 @@
         "cookies:read",
         "relays:read"
       ],
-      "archive": "app-hark-1.4.0.zip",
-      "size_bytes": 29035,
-      "sha256": "19b7a84f981f2296b4e8d34f04ace54850250770666d9ee90964677bc34e0092",
-      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-hark-1.4.0.zip",
-      "signature_ed25519": "0VGNZJ5yhDQYL0vAyc/sQagDMYQ14qDZfX6icH5gD4wjbQDsvIquyPb9gXaTNA7F4c7zZKbgisILCY1zyjxvCQ=="
+      "archive": "app-hark-1.4.1.zip",
+      "size_bytes": 29915,
+      "sha256": "8fe034481be7a6f6270bb7104cce100d5b0a3412233e8d2789f3e87a89e5e463",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-hark-1.4.1.zip",
+      "signature_ed25519": "Qe/gnVrbXbGGk9dk2ntVTEChdltOgBqwNkv0634wrvZp8rB2tPoAxpRQj9bN8cmiDPR/LSMcICqXPEx5KjlNAQ=="
     },
     {
       "id": "app-muse",
       "name": "Meta Muse",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "min_prismdock_version": "1.4.0",
       "target_app": "muse",
       "kind": "app",
@@ -130,7 +130,7 @@
       "color": "#a78bfa",
       "verified": true,
       "summary": "Meta Muse 应用适配插件：支持离线单号/批量刷新周限额与永久额外额度（自动发现 Next-Action ID）、登录过期红标、HTTP 429 限流提示、智能切号、动态重置倒计时及双域 Cookie（muse.ai + meta.com）引导。",
-      "changelog": "v1.4.0：适配 PrismDock v1.5 插件上下文收窄与权限机制——清单补充声明 cookies:read / relays:read 权限；工作区改用 context.workspace_dir，额度快照改用 context.quotas.latest，待注入 Cookie 改用 context.cookies.read（旧版底座 1.4.x 自动回退旧接口）；启用 ui/muse-logo.png 作为插件图片图标，插件中心、顶栏徽章与抽屉头部统一显示 Muse Logo。v1.3.2：抽屉内置 3 秒轻量轮询（get_state light 模式只读本地数据库快照，不请求 Muse 网站），打开 Muse 身份浏览器被动采集到新额度后，抽屉内额度自动跟随顶栏胶囊更新，无需手动刷新或切换 Tab。v1.3.1：总览态（overview）与工作台单身份态（profile）抽屉均改为 box 平铺盒，不再占用独立 Tab 页签；总览态仅保留批量刷新按钮（不展示具体身份额度），工作台态展示完整单号面板。v1.3.0：适配 PrismDock v1.4.0 双作用域抽屉，顶栏胶囊精简为「周: x% · 额外: 剩…」短指标，悬停浮层改用紧凑单行卡（避免内部滚动），UI 对齐 v1.4.0 设计规范（12px 最小字号、线性 SVG 图标、双主题语义色板），新增批量展示接口。",
+      "changelog": "v1.4.1：展示时按快照内的重置时间自动回滚——周限额重置时间已过时，本地按重置后满额展示（已用 0%、剩余 100%，标注「已重置（本地估算，待同步）」），永久额外额度不受影响，无需访问 Muse 网站；真实数值仍以打开内置浏览器被动采集或手动刷新为准。v1.4.0：适配 PrismDock v1.5 插件上下文收窄与权限机制——清单补充声明 cookies:read / relays:read 权限；工作区改用 context.workspace_dir，额度快照改用 context.quotas.latest，待注入 Cookie 改用 context.cookies.read（旧版底座 1.4.x 自动回退旧接口）；启用 ui/muse-logo.png 作为插件图片图标，插件中心、顶栏徽章与抽屉头部统一显示 Muse Logo。v1.3.2：抽屉内置 3 秒轻量轮询（get_state light 模式只读本地数据库快照，不请求 Muse 网站），打开 Muse 身份浏览器被动采集到新额度后，抽屉内额度自动跟随顶栏胶囊更新，无需手动刷新或切换 Tab。v1.3.1：总览态（overview）与工作台单身份态（profile）抽屉均改为 box 平铺盒，不再占用独立 Tab 页签；总览态仅保留批量刷新按钮（不展示具体身份额度），工作台态展示完整单号面板。v1.3.0：适配 PrismDock v1.4.0 双作用域抽屉，顶栏胶囊精简为「周: x% · 额外: 剩…」短指标，悬停浮层改用紧凑单行卡（避免内部滚动），UI 对齐 v1.4.0 设计规范（12px 最小字号、线性 SVG 图标、双主题语义色板），新增批量展示接口。",
       "permissions": [
         "profiles:read",
         "metrics:write",
@@ -138,11 +138,11 @@
         "cookies:read",
         "relays:read"
       ],
-      "archive": "app-muse-1.4.0.zip",
-      "size_bytes": 26187,
-      "sha256": "5bac94c3600b10f19adbba817b1aeeb8063deb033d2d49bc5605403ce6a7b753",
-      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-muse-1.4.0.zip",
-      "signature_ed25519": "YvtcT2GcfLvB5iWS7m2pLpdN18I0CV3H978LB7Vr39C3WP+dBwNZBrrPuyoD+bXlyTwOJ0W3Ew5l+r5LgMieBg=="
+      "archive": "app-muse-1.4.1.zip",
+      "size_bytes": 27075,
+      "sha256": "c9842187fe23d2308bf0d6b410cc76601569c07894554237153835126e681fad",
+      "download_url": "https://github.com/silestar/prism-dock-store/releases/download/plugins-v1.1.0/app-muse-1.4.1.zip",
+      "signature_ed25519": "rEXuKEDHtrmeBgjtpdZ5Bluy8jdB2hGgBV/+cesAi1HthRqFr9ipPqnjYkOAKBz41LsaICp9Dd1Qd9D6hBC9DA=="
     },
     {
       "id": "proxy-pool",
